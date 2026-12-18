@@ -1,7 +1,7 @@
 ---
 name: ai-contract-reviewer
 description: >-
-  Use when applying AI Contract Reviewer: Audit contracts for risky clauses, missing protections, obligations, and redline suggestions. / Rà soát rủi ro điều khoản hợp đồng, nghĩa vụ pháp lý và gợi ý phương án đàm phán sửa đổi.
+  Use when you need to audit contracts for risky clauses, missing protections, obligations, and redline suggestions | Kích hoạt khi cần rà soát rủi ro điều khoản hợp đồng, nghĩa vụ pháp lý và gợi ý phương án đàm phán sửa đổi.
 ---
 
 # AI Contract Reviewer

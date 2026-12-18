@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-contract-reviewer",
   "homepage": "https://github.com/vbc-official",
-  "description": "Audit contracts for risky clauses, missing protections, obligations, and redline suggestions. Rà soát rủi ro điều khoản hợp đồng, nghĩa vụ pháp lý và gợi ý phương án đàm phán sửa đổi. Target: Founders, Ops, Procurement / Chủ doanh nghiệp, Mua hàng, Vận hành.",
+  "description": "Audit contracts for risky clauses, missing protections, obligations, and redline suggestions | Rà soát rủi ro điều khoản hợp đồng, nghĩa vụ pháp lý và gợi ý phương án đàm phán sửa đổi",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Review a draft or counterparty contract before signing (NDA, MSA, SOW, SaaS, Vendor, Agency, Lease, Employment)",
